@@ -5766,7 +5766,7 @@
       <span t-field="table_line.qty_received" t-options-widget="&quot;&quot;"/>
     </td>
     <td class="text-end">
-      <span t-field="table_line.Studio_Deliver_Remainder" style="color:#CE0000"/>
+      <span t-field="table_line.deliver_remainder" style="color:#CE0000"/>
     </td>
     <td class="text-end">
       <span t-field="table_line.qty_invoiced" t-options-widget="&quot;&quot;"/>
@@ -6388,7 +6388,7 @@
       <span t-field="table_line.qty_received" t-options-widget="&quot;&quot;"/>
     </td>
     <td class="text-end">
-      <span t-field="table_line.Studio_Deliver_Remainder" style="color:#CE0000"/>
+      <span t-field="table_line.deliver_remainder" style="color:#CE0000"/>
     </td>
     <td class="text-end">
       <span t-field="table_line.qty_invoiced" t-options-widget="&quot;&quot;"/>
@@ -8101,7 +8101,7 @@
       <span t-field="table_line.qty_received" t-options-widget="&quot;&quot;"/>
     </td>
     <td class="text-end">
-      <span t-field="table_line.Studio_Deliver_Remainder" style="color:#CE0000"/>
+      <span t-field="table_line.deliver_remainder" style="color:#CE0000"/>
     </td>
     <td class="text-end">
       <span t-field="table_line.qty_invoiced" t-options-widget="&quot;&quot;"/>
@@ -9128,7 +9128,7 @@
       <span t-field="table_line.qty_received" t-options-widget="&quot;&quot;"/>
     </td>
     <td class="text-end">
-      <span t-field="table_line.Studio_Deliver_Remainder" style="color:#CE0000"/>
+      <span t-field="table_line.deliver_remainder" style="color:#CE0000"/>
     </td>
     <td class="text-end">
       <span t-field="table_line.qty_invoiced" t-options-widget="&quot;&quot;"/>
@@ -9242,7 +9242,7 @@
       <span t-field="table_line.qty_received" t-options-widget="&quot;&quot;"/>
     </td>
     <td class="text-end">
-      <span t-field="table_line.Studio_Deliver_Remainder" style="color:#CE0000"/>
+      <span t-field="table_line.deliver_remainder" style="color:#CE0000"/>
     </td>
     <td class="text-end">
       <span t-field="table_line.qty_invoiced" t-options-widget="&quot;&quot;"/>
@@ -20953,7 +20953,7 @@ Estimated Sheet</span></h2>
       <span t-field="table_line.qty_received" t-options-widget="&quot;&quot;"/>
     </td>
     <td class="text-end">
-      <span t-field="table_line.Studio_Deliver_Remainder" style="color:#CE0000"/>
+      <span t-field="table_line.deliver_remainder" style="color:#CE0000"/>
     </td>
     <td class="text-end">
       <span t-field="table_line.qty_invoiced" t-options-widget="&quot;&quot;"/>
@@ -28505,7 +28505,7 @@ Estimated Sheet</span></h2>
   </xpath>
   <xpath expr="/t/t/div/table/tbody/tr/td[8]" position="after">
     <td>
-      <span t-field="table_line.Studio_Deliver_Remainder"/>
+      <span t-field="table_line.deliver_remainder"/>
     </td>
   </xpath>
   <xpath expr="/t/t/div/table/thead/tr/th[9]" position="after">
