@@ -11,7 +11,7 @@
 <!-- DROPPED default_41_x_pr_line_cash_sequence: field owned by BugFix-Purchase not in Studio-Misc deps -->
 <!-- DROPPED default_43_x_pr_line_cash_currency_id: field owned by BugFix-Purchase not in Studio-Misc deps -->
 <!-- DROPPED default_44_x_purchase_request_cas_currency_id: field owned by BugFix-Purchase not in Studio-Misc deps -->
-<!-- DROPPED default_45_x_purchase_request_cas_x_studio_selection_field_I: field owned by BugFix-Purchase not in Studio-Misc deps -->
+<!-- DROPPED default_45_x_purchase_request_cas_selection_field_I: field owned by BugFix-Purchase not in Studio-Misc deps -->
 <!-- DROPPED default_46_x_purchase_request_cas_pr_reference: field owned by BugFix-Purchase not in Studio-Misc deps -->
 <!-- DROPPED default_47_x_pr_non_inventory_active: field owned by BugFix-Purchase not in Studio-Misc deps -->
 <!-- DROPPED default_48_x_pr_non_inventory_sequence: field owned by BugFix-Purchase not in Studio-Misc deps -->

@@ -47,7 +47,7 @@
 <!-- DROPPED default_370_purchase_order_quality_check: field owned by BugFix-Purchase not in Studio-Misc deps -->
 <!-- DROPPED default_371_mrp_eco_error: field owned by BugFix-MRP not in Studio-Misc deps -->
 <!-- DROPPED default_372_helpdesk_ticket_quick_repair_status: field owned by Fix-repair not in Studio-Misc deps -->
-<!-- DROPPED default_373_x_minimum_sales_margin_x_studio_sales_order_vali: field owned by BugFix-Sales not in Studio-Misc deps -->
+<!-- DROPPED default_373_x_minimum_sales_margin_sales_order_vali: field owned by BugFix-Sales not in Studio-Misc deps -->
 <!-- DROPPED default_374_sale_order_repair_validation: field owned by BugFix-Sales not in Studio-Misc deps -->
 <!-- DROPPED default_375_product_template_allow_out_of_stock_order: field owned by website_sale_stock not in Studio-Misc deps -->
 <!-- DROPPED default_376_product_template_available_threshold: field owned by website_sale_stock not in Studio-Misc deps -->

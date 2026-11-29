@@ -2,7 +2,7 @@
     # upgrade-testing branch: data files below are commented out - this branch installs
     # functions only, no data is seeded.
     "name": "Jinasena : Module : Studio-Misc",
-    "version": "17.0.0.0.131",
+    "version": "17.0.0.0.132",
     "summary": (
         "Catch-all landing zone for Studio-created artefacts that "
         "don't fit any of the domain-specific companion modules "
@@ -50,7 +50,7 @@
         "account",
         "studio_usermodel_migration",
         "BugFix-Project",  # ACL rows use departments, project_category etc.
-        "BugFix-Accounting",  # ACL rows use account.move, x_studio_* fields
+        "BugFix-Accounting",  # ACL rows use account.move, Studio fields
         "BugFix-Stock",  # ACL rows use stock.picking, x_material_request_* models
         "BugFix-MRP",  # ACL rows use mrp.production, x_mrp_* models
         # declares res.partner.payment_method + other Sales x_ fields
@@ -65,22 +65,12 @@
         "data/purchase_requisition_data.xml",
         "data/res_groups_data.xml",
         "data/ir_attachment_data.xml",
-        "data/x_test02_data.xml",
         "data/crm_lead_data.xml",
         "data/record_rules_gap.xml",
-        "data/x_product_test_data.xml",
         "data/product_template_data.xml",
         "data/res_partner_data.xml",
         "data/customer_groups_data.xml",
         "data/sales_model_debug_data.xml",
-        "data/x_test_1_data.xml",
-        "data/x_test_form_data.xml",
-        "data/x_test_layout_data.xml",
-        "data/x_test_model_link_2_data.xml",
-        "data/x_test_model_link_data.xml",
-        "data/x_test_model_primary_data.xml",
-        "data/x_testapp_data.xml",
-        "data/x_testdepartment_data.xml",
         "data/website_faq_data.xml",
         "data/website_faqs_data.xml",
         "data/work_center_costing_data.xml",
@@ -124,22 +114,11 @@
         "views/loyalty_rule_views.xml",
         "views/uom_category_views.xml",
         "views/misc_product_product_views.xml",
-        "views/x_product_test_views.xml",
-        "views/x_test02_views.xml",
-        "views/x_test_1_views.xml",
-        "views/x_test_form_views.xml",
-        "views/x_test_layout_views.xml",
-        "views/x_test_model_link_2_views.xml",
-        "views/x_test_model_link_views.xml",
-        "views/x_test_model_primary_views.xml",
-        "views/x_testapp_views.xml",
-        "views/x_testdepartment_views.xml",
         "views/website_faq_views.xml",
         "views/website_faqs_views.xml",
         "views/res_currency_views.xml",
         "views/bve_salesreport_views.xml",
         "views/bve_samplebalancemovementreport_views.xml",
-        "views/x_bve_test1_views.xml",
         "views/custom_reports_tag_views.xml",
         "views/customer_groups_views.xml",
         # "views/project_task_worksheet_template_1_views.xml",  #

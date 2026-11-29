@@ -132,7 +132,6 @@
   <menuitem id="menu_f6r2_test_app_05_mrp_bom_overhead_cost" name="mrp.bom.overhead.cost" parent="menu_f6r2_test_app_05" action="BugFix-MRP.action_mrp_bom_overhead_cost" sequence="8"/>
   <menuitem id="menu_f6r2_test_app_05_mrp_bom_general_cost" name="mrp.bom.general.cost" parent="menu_f6r2_test_app_05" action="BugFix-MRP.action_mrp_bom_general_cost" sequence="9"/>
   <menuitem id="menu_f6r2_test_app_05_stock_move" name="stock.move" parent="menu_f6r2_test_app_05" action="BugFix-Stock.aw_f4_stock_move_stock_move_1"/>
-  <menuitem id="menu_f6r2_test_app_05_product_test" name="product.test" parent="menu_f6r2_test_app_05" action="BugFix-Studio-Misc.act_window_1139_product_test" sequence="11"/>
   <menuitem id="menu_f6r2_test_app_05_account_move_line" name="account.move.line" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.aw_f4_account_move_line_account_move_line" sequence="12"/>
   <menuitem id="menu_f6r2_test_app_05_mass_produce_serial" name="Mass Produce Serial" parent="menu_f6r2_test_app_05" action="BugFix-MRP.action_mass_produce_serial" sequence="13"/>
   <menuitem id="menu_f6r2_test_app_05_mass_produce_serial_line" name="Mass Produce Serial Line" parent="menu_f6r2_test_app_05" action="BugFix-MRP.action_mass_produce_serial_line" sequence="14"/>
@@ -145,15 +144,11 @@
   <menuitem id="menu_f6r2_test_app_05_res_partner" name="res.partner" parent="menu_f6r2_test_app_05" action="BugFix-Sales.aw_f4_res_partner_res_partner" sequence="21"/>
   <menuitem id="menu_f6r2_test_app_05_account_payment" name="account.payment" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_account_payment" sequence="22"/>
   <menuitem id="menu_f6r2_test_app_05_temp_conn_line" name="TEMP CONN LINE" parent="menu_f6r2_test_app_05" action="BugFix-Stock.action_temp_conn_line" sequence="23"/>
-  <menuitem id="menu_f6r2_test_app_05_test_form" name="TEST FORM" parent="menu_f6r2_test_app_05" action="BugFix-Studio-Misc.act_window_1666_test_form" sequence="24"/>
   <menuitem id="menu_f6r2_test_app_05_rm_daily_s1" name="RM Daily S1" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_daily_s1" sequence="25"/>
   <menuitem id="menu_f6r2_test_app_05_rm_daily_s2" name="RM Daily S2" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_daily_s2" sequence="26"/>
   <menuitem id="menu_f6r2_test_app_05_rm_daily_s3" name="RM Daily S3" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_daily_s3" sequence="27"/>
   <menuitem id="menu_f6r2_test_app_05_rm_customer_wise_invoices" name="RM Customer wise Invoices" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_customer_wise_invoices" sequence="28"/>
   <menuitem id="menu_f6r2_test_app_05_rm_cust_invoice_s1" name="RM Cust Invoice S1" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_cust_invoice_s1" sequence="29"/>
-  <menuitem id="menu_f6r2_test_app_05_test_model_primary" name="TEST MODEL PRIMARY" parent="menu_f6r2_test_app_05" action="BugFix-Studio-Misc.act_window_1685_test_model_primary" sequence="30"/>
-  <menuitem id="menu_f6r2_test_app_05_test_model_link" name="TEST MODEL LINK" parent="menu_f6r2_test_app_05" action="BugFix-Studio-Misc.act_window_1686_test_model_link" sequence="31"/>
-  <menuitem id="menu_f6r2_test_app_05_test_model_link_2" name="Test Model Link 2" parent="menu_f6r2_test_app_05" action="BugFix-Studio-Misc.act_window_1687_test_model_link_2" sequence="32"/>
   <menuitem id="menu_f6r2_test_app_05_rm_sales_order_line" name="RM Sales Order Line" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_sales_order_line" sequence="33"/>
   <menuitem id="menu_f6r2_test_app_05_rm_production_orders" name="RM Production Orders" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_wip_production_orders" sequence="34"/>
   <menuitem id="menu_f6r2_test_app_05_rm_none_moving" name="RM None Moving" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_slow_moving_items" sequence="35"/>
@@ -167,7 +162,6 @@
   <menuitem id="menu_f6r2_test_app_05_rm_gross_margin_estimated" name="RM Gross Margin - Estimated" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_gross_margin_estimated" sequence="44"/>
   <menuitem id="menu_f6r2_test_app_05_rm_gross_margin_actuals" name="RM Gross Margin - Actuals" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_gross_margin_actuals" sequence="45"/>
   <menuitem id="menu_f6r2_test_app_05_rm_gross_margin_invoice_details" name="RM Gross Margin - Invoice Details" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_gross_margin_invoice_details" sequence="46"/>
-  <menuitem id="menu_f6r2_test_app_05_test_layout" name="Test Layout" parent="menu_f6r2_test_app_05" action="BugFix-Studio-Misc.act_window_2109_test_layout" sequence="47"/>
   <menuitem id="menu_f6r2_test_app_05_temp_estimated" name="Temp_Estimated" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_temp_estimated" sequence="48"/>
   <menuitem id="menu_f6r2_test_app_05_temp_actual_budget" name="Temp_Actual_Budget" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_temp_actual_budget" sequence="49"/>
   <menuitem id="menu_f6r2_test_app_05_rm_gross_margin_comparison" name="RM Gross Margin - Comparison" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_gross_margin_comparison" sequence="50"/>
@@ -221,7 +215,6 @@
   <menuitem id="menu_f6r2_test_app_05_journal" name="Journal" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_journal" sequence="129"/>
   <menuitem id="menu_f6r2_test_app_05_account_analytic_account" name="account.analytic.account" parent="menu_f6r2_test_app_05" action="BugFix-Analytics.action_account_analytic_account" sequence="130"/>
   <menuitem id="menu_f6r2_test_app_05_account_analytic_plan" name=" account.analytic.plan" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_account_analytic_plan" sequence="131"/>
-  <menuitem id="menu_f6r2_test_app_05_test02" name="TEST02" parent="menu_f6r2_test_app_05" action="BugFix-Studio-Misc.act_window_848_test02" sequence="132"/>
   <menuitem id="menu_f6r2_test_app_05_test_rm_gross_margin_actuals" name="Test - RM Gross Margin - Actuals" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_3623_test_rm_gross_margin_actuals" sequence="133"/>
   <menuitem id="menu_f6r2_test_app_05_costing_worksheet" name="Costing Worksheet" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_costing_worksheet" sequence="89"/>
   <menuitem id="menu_f6r2_test_app_05_imports" name="Imports" parent="menu_f6r2_test_app_05" sequence="1"/>
@@ -335,8 +328,6 @@
   <menuitem id="menu_taxes" name="Taxes" parent="account_accountant.menu_accounting" action="BugFix-Accounting.action_taxes" sequence="36"/>
   <menuitem id="menu_customer_letter_report" name="Customer Letter Report" parent="helpdesk.helpdesk_ticket_report_menu_main" action="Fix-repair.action_customer_letter_report" sequence="3"/>
   <menuitem id="menu_sales_invoice_lines" name="Sales invoice lines" parent="sale.menu_sale_report" action="BugFix-Studio-Misc.action_sales_invoice_lines_d7" sequence="2"/>
-  <menuitem id="menu_f6_test_app" name="TEST APP" action="BugFix-Studio-Misc.act_window_843_test_app" sequence="0"/>
-  <menuitem id="menu_f6_test_app_02" name="Test App 02" action="BugFix-Studio-Misc.act_window_844_test_app_02" sequence="2"/>
   <menuitem id="menu_website_faq" name="Website FAQ" sequence="10"/>
   <menuitem id="menu_website_faqs" name="website FAQs" parent="menu_website_faq" sequence="10"/>
   <menuitem id="menu_update_ot" name="Update OT" parent="hr_attendance.menu_hr_attendance_root" sequence="100"/>

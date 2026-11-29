@@ -2,7 +2,7 @@
 <odoo>
     <data noupdate="1">
     <!-- DROPPED default_580_sale_order_picking_policy: field owned by sale_stock not in Studio-Misc deps -->
-<!-- DROPPED default_581_x_minimum_sales_margin_x_studio_last_purchase_pr: field owned by BugFix-Sales not in Studio-Misc deps -->
+<!-- DROPPED default_581_x_minimum_sales_margin_last_purchase_pr: field owned by BugFix-Sales not in Studio-Misc deps -->
 <record id="default_website_faq_active" model="ir.default">
       <field name="field_id" ref="BugFix-Studio-Misc.field_website_faq__active"/>
       <field name="json_value">true</field>

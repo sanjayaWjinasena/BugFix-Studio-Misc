@@ -31372,7 +31372,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
@@ -31391,7 +31391,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
@@ -31416,7 +31416,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
@@ -31439,7 +31439,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
@@ -31465,7 +31465,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
@@ -31504,7 +31504,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
@@ -31567,7 +31567,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
@@ -31614,7 +31614,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
@@ -31643,7 +31643,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
@@ -31662,7 +31662,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
@@ -31681,7 +31681,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
@@ -31824,7 +31824,7 @@ Estimated Sheet</span></h2>
         </tr>
       </thead>
       <tbody>
-        <tr t-foreach="doc.x_studio_one2many_field_NnwYC" t-as="table_line">
+        <tr t-foreach="doc.order_line" t-as="table_line">
           <td>
             <span t-field="table_line.display_name"/>
           </td>
