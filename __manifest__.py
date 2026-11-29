@@ -61,6 +61,7 @@
         "security/bugfix_studio_misc_security.xml",
         "security/removed_handmade_access_rights.xml",
         "security/ir.model.access.csv",
+        "security/stock_picking_type_access.xml",
         "data/purchase_requisition_data.xml",
         "data/res_groups_data.xml",
         "data/ir_attachment_data.xml",
