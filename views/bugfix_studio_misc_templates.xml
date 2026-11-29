@@ -18622,12 +18622,257 @@ Estimated Sheet</span></h2>
       <field name="type">qweb</field>
       <field name="key">studio_customization.studio_report_docume_4ba14515-b356-4e1d-8b52-1811bba71761_document</field>
       <field name="arch" type="xml">
-        <t t-name="studio_report_document">
+<t t-name="studio_report_document">
                     <t t-call="web.external_layout">
-                        <div class="page"/>
+                        <div class="page">
+    <div class="row">
+      <div class="col h2">
+        <span>Repair Status Details: </span>
+    <span t-field="doc.display_name"/>
+  </div>
+    </div>
+    <div class="row">
+      </div>
+    <div class="row">
+      </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span>
+      <strong>Status: New</strong>
+    </span>
+  </div>
+      <div class="col-6">
+        <span>
+      <strong>Status: Estimation Approval Received</strong>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated by:</span>
+    <span t-field="doc.create_uid"/>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated by:</span>
+    <span t-field="doc.created_by_5"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated on:</span>
+  <span t-field="doc.create_date"/>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated on:</span>
+  <span t-field="doc.created_on_5"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span>
+      <strong>Status: Sent to Factory</strong>
+    </span>
+  </div>
+      <div class="col-6">
+        <span>
+      <strong>Status: Advance Received</strong>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated by:</span>
+    <span t-field="doc.created_by_1"/>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated by:</span>
+    <span t-field="doc.created_by_6"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated on:</span>
+    <span t-field="doc.created_on_1"/>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated on:</span>
+    <span t-field="doc.created_on_6"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span>
+      <strong>Status: Received at Factory</strong>
+    </span>
+  </div>
+      <div class="col-6">
+        <span>
+      <strong>Status: Repair Started</strong>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated by:</span>
+    <span t-field="doc.created_by_2"/>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated by:</span>
+    <span t-field="doc.created_by_7"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated on:</span>
+    <span t-field="doc.created_on_2"/>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated on:</span>
+    <span t-field="doc.created_on_7"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span>
+      <strong>Status: Diagnosis</strong>
+    </span>
+  </div>
+      <div class="col-6">
+        <span>
+      <strong>Status: Repair Completed</strong>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated by:</span>
+    <span t-field="doc.created_by_3"/>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated by:</span>
+    <span t-field="doc.created_by_8"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated on:</span>
+    <span t-field="doc.created_on_3"/>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated on:</span>
+    <span t-field="doc.created_on_8"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span>
+      <strong>Status: Estimation Sent to Customer</strong>
+    </span>
+  </div>
+      <div class="col-6">
+        <span>
+      <strong>Status: Sent to Sales Centre</strong>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated by:</span>
+    <span t-field="doc.created_by_4"/>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated by:</span>
+    <span t-field="doc.created_by_9"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated on:</span>
+    <span t-field="doc.created_on_4"/>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated on:</span>
+    <span t-field="doc.created_on_9"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span>
+      <br/>
+    </span>
+  </div>
+      <div class="col-6">
+        <span>
+      <strong>Status: Received at Sales Centre</strong>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span>
+      <br/>
+    </span>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated by:</span>
+    <span t-field="doc.created_by_10"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span>
+      <br/>
+    </span>
+  </div>
+      <div class="col-6">
+        <span style="width:100px;display:inline-block">Updated on:</span>
+    <span t-field="doc.created_on_10"/>
+  </div>
+    </div></div>
                     </t>
                 </t>
-
       </field>
     </record>
     <record id="view_report_document_73c7b165_17" model="ir.ui.view">
@@ -18635,12 +18880,259 @@ Estimated Sheet</span></h2>
       <field name="type">qweb</field>
       <field name="key">studio_customization.studio_report_docume_73c7b165-9179-4119-993c-d9ea506c43eb_document</field>
       <field name="arch" type="xml">
-        <t t-name="studio_report_document">
+<t t-name="studio_report_document">
                     <t t-call="web.external_layout">
-                        <div class="page"/>
+                        <div class="page">
+    <div class="row">
+      <div class="col h2">
+        <span>
+      <strong>Repair Receipt</strong>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      </div>
+    <div class="row">
+      </div>
+    <div class="row">
+      <div class="col-6">
+        <span style="width:150px;display:inline-block">
+      <strong>Repair Receipt No:</strong>
+    </span>
+  <span t-field="doc.display_name" class="o_bold"/>
+      </div>
+      <div class="col-6">
+        <span>
+      <strong>Date:</strong>
+    <span t-field="doc.create_date" class="o_bold"/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">Customer Name:</span>
+    <span t-field="doc.partner_id"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">Address:</span>
+    <span t-field="doc.partner_id.street"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">
+      <br/>
+    </span>
+  <span t-field="doc.partner_id.street2"/>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">
+      <br/>
+    </span>
+  <span t-field="doc.partner_id.city"/>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">
+      <br/>
+    </span>
+  <span t-field="doc.partner_id.zip"/>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">
+      <br/>
+    </span>
+  <span t-field="doc.partner_id.country_id"/>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">Phone:</span>
+    <span t-field="doc.partner_phone"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">Mobile:</span>
+    <span t-field="doc.partner_id.mobile"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">Email:</span>
+    <span t-field="doc.partner_email"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">Product No:</span>
+    <span t-field="doc.product_id.code"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">Product Name:</span>
+  <span t-field="doc.product_id"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">Serial No:</span>
+    <span t-field="doc.serial_no"/>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span style="width:150px;display:inline-block">Repair Type:</span>
+    <span t-field="doc.ticket_type_id"/>
+  </div>
+    </div>
+    <div class="row">
+      </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <span style="font-size: 13px">
+        <strong>In Handling over this item &amp; obtaining this receipt, I accept the conditions below.</strong>
+      </span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col text-center">
+        <span>
+      <span style="font-size: 13px"><strong>CONDITIONS</strong>  </span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <span style="font-size: 13px">1. This receipt must be produced when taking delivery of the machine, whether it is repaired or not. If the receipt</span>
+      <br/>
+      <span style="font-size: 13px">is lost, an affidavit must be submitted. In the alternative, the pump will be handed over to the holder of the ID card</span>
+      <br/>
+      <span style="font-size: 13px">where the number is given above.</span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <span style="font-size: 13px">2. All repair transactions are strictly on CASH basis.</span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <span style="font-size: 13px">3. In order to submit a quotation for the repair of this Machine, it is necessary for us to dismantle the same. Our</span>
+      <br/>
+      <span style="font-size: 13px">charges for this work is Rs....................... In event of the quotation not being accepted, the amount will have to</span>
+      <br/>
+      <span style="font-size: 13px">be paid to us before the machine can be returned.</span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <span style="font-size: 13px">4. Machinery and parts sent for repairs are stored at customers risk from all causes, and must be removed within</span>
+      <br/>
+      <span style="font-size: 13px">7 days from the date of submission of our quotation, unless an order is accepted by us for the repair.    </span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col">
+        <span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    <div class="row">
+      <div class="col-6">
+        <span>
+      <span style="font-size: 13px">
+        <strong>Jinasena Ltd</strong>
+      </span>
+      <br/>
+    </span>
+  </div>
+      <div class="col-6">
+        <span>
+      <span style="font-size: 13px">
+        <strong>For &amp; on behalf of the Owner</strong>
+      </span>
+      <br/>
+    </span>
+  </div>
+    </div>
+    </div>
                     </t>
                 </t>
-
       </field>
     </record>
     <record id="view_report_document_78e655c4" model="ir.ui.view">
