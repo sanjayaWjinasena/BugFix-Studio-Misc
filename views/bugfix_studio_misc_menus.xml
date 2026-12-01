@@ -152,7 +152,6 @@
   <menuitem id="menu_f6r2_test_app_05_rm_sales_order_line" name="RM Sales Order Line" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_sales_order_line" sequence="33"/>
   <menuitem id="menu_f6r2_test_app_05_rm_production_orders" name="RM Production Orders" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_wip_production_orders" sequence="34"/>
   <menuitem id="menu_f6r2_test_app_05_rm_none_moving" name="RM None Moving" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_slow_moving_items" sequence="35"/>
-  <menuitem id="menu_f6r2_test_app_05_rm_date_test" name="RM Date Test" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_1744_rm_date_test" sequence="36"/>
   <menuitem id="menu_f6r2_test_app_05_config_settings" name="config.settings" parent="menu_f6r2_test_app_05" action="BugFix-Studio-Misc.action_config_settings" sequence="37"/>
   <menuitem id="menu_f6r2_test_app_05_rm_sales_prod_purch" name="RM Sales Prod. Purch." parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_sales_prod_purch" sequence="38"/>
   <menuitem id="menu_f6r2_test_app_05_rm_prod_summary_split" name="RM Prod. Summary Split" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_rm_prod_summary_split" sequence="39"/>
@@ -215,7 +214,6 @@
   <menuitem id="menu_f6r2_test_app_05_journal" name="Journal" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_journal" sequence="129"/>
   <menuitem id="menu_f6r2_test_app_05_account_analytic_account" name="account.analytic.account" parent="menu_f6r2_test_app_05" action="BugFix-Analytics.action_account_analytic_account" sequence="130"/>
   <menuitem id="menu_f6r2_test_app_05_account_analytic_plan" name=" account.analytic.plan" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_account_analytic_plan" sequence="131"/>
-  <menuitem id="menu_f6r2_test_app_05_test_rm_gross_margin_actuals" name="Test - RM Gross Margin - Actuals" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_3623_test_rm_gross_margin_actuals" sequence="133"/>
   <menuitem id="menu_f6r2_test_app_05_costing_worksheet" name="Costing Worksheet" parent="menu_f6r2_test_app_05" action="BugFix-Accounting.action_costing_worksheet" sequence="89"/>
   <menuitem id="menu_f6r2_test_app_05_imports" name="Imports" parent="menu_f6r2_test_app_05" sequence="1"/>
   <menuitem id="menu_f6r2_test_app_05_projects" name="Projects" parent="menu_f6r2_test_app_05" sequence="2"/>
