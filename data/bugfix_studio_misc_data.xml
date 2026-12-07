@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="default_misc_charge_codes_accounting_active" model="ir.default">
+      <field name="field_id" search="[('model','=','misc_charge_codes'),('name','=','active')]"/>
+      <field name="json_value">true</field>
+    </record>
+    <record id="default_misc_charge_codes_sequence" model="ir.default">
+      <field name="field_id" search="[('model','=','misc_charge_codes'),('name','=','sequence')]"/>
+      <field name="json_value">10</field>
+    </record>
+  <record id="BugFix-Approvals.rule_91_production_order_button_unbuild_manufacturing_jin_manufactur" model="studio.approval.rule">
+    <field name="group_id" ref="BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_production_orders_dismantler"/>
+  </record>
+  <record id="BugFix-Approvals.rule_92_production_order_button_scrap_manufacturing_jin_manufacturin" model="studio.approval.rule">
+    <field name="group_id" ref="BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_production_orders_dismantler"/>
+  </record>
+</odoo>

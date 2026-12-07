@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """v17.0.0.0.110: set evaluation_type='equation' on object_write actions
 whose `value` is a Python expression (not a literal).
 
@@ -6,7 +5,8 @@ v0.0.109 back-filled update_path from update_field_id.name, which unblocked
 the KeyError('') crash. But the next error path hit was:
 
   ValueError: could not convert string to float:
-    'record.x_studio_quantity - (record.x_studio_po_quantity + record.x_studio_cash_quantity)'
+    'record.quantity - (record.po_quantity +
+    record.cash_quantity)'
 
 Odoo's object_write handler reads `value` and, with evaluation_type='value'
 (the default), tries to coerce it to the field's native type. For a numeric
@@ -23,47 +23,56 @@ eval_type != 'equation' already.
 
 ORM only, no cr.execute.
 """
+
 import logging
 import re
 
-from odoo import api, SUPERUSER_ID
+from odoo import SUPERUSER_ID, api
 
 _logger = logging.getLogger(__name__)
 
 # Signals that a value is a Python expression, not a literal:
 #   record.x_...   env['...']   self.id   + - * /   assignment
-EXPR_HINT = re.compile(r'record\.|\benv\[|\benv\.|\bself\.|[+\-*/()]|^[a-zA-Z_]+\s*=')
+EXPR_HINT = re.compile(r"record\.|\benv\[|\benv\.|\bself\.|[+\-*/()]|^[a-zA-Z_]+\s*=")
 
 
 def migrate(cr, version):
     if not version:
         return
     env = api.Environment(cr, SUPERUSER_ID, {})
-    Action = env['ir.actions.server'].sudo()
-    candidates = Action.search([
-        ('state', '=', 'object_write'),
-        ('value', '!=', False),
-        ('evaluation_type', '!=', 'equation'),
-    ])
+    Action = env["ir.actions.server"].sudo()
+    candidates = Action.search(
+        [
+            ("state", "=", "object_write"),
+            ("value", "!=", False),
+            ("evaluation_type", "!=", "equation"),
+        ]
+    )
     fixed = 0
     for act in candidates:
-        val = act.value or ''
+        val = act.value or ""
         if not EXPR_HINT.search(val):
             continue
         try:
-            act.evaluation_type = 'equation'
+            act.evaluation_type = "equation"
             fixed += 1
             _logger.info(
-                '[BugFix-Studio-Misc v110] action id=%s %r: evaluation_type '
-                '<- equation (value=%r)',
-                act.id, act.name, val[:80],
+                "[BugFix-Studio-Misc v110] action id=%s %r: evaluation_type "
+                "<- equation (value=%r)",
+                act.id,
+                act.name,
+                val[:80],
             )
         except Exception as e:
             _logger.warning(
-                '[BugFix-Studio-Misc v110] action id=%s %r: skip, %s',
-                act.id, act.name, e,
+                "[BugFix-Studio-Misc v110] action id=%s %r: skip, %s",
+                act.id,
+                act.name,
+                e,
+                exc_info=True,
             )
     _logger.info(
-        '[BugFix-Studio-Misc v110] fixed %d of %d candidate object_write actions.',
-        fixed, len(candidates),
+        "[BugFix-Studio-Misc v110] fixed %d of %d candidate object_write actions.",
+        fixed,
+        len(candidates),
     )
