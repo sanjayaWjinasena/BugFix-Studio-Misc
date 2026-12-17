@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <!-- Record rules and menu visibility the Jinasena groups had on production, entered by hand there
+       (Settings > Technical). Ported from the Clear-DB reference (2026-12-08): rights only, no users.
+       Access rules: security/handmade/ir.model.access.csv. -->
+  <record id="account_payment.payment_token_billing_rule" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="account.account_move_line_see_all" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="account.account_move_line_rule_group_invoice" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="point_of_sale.rule_pos_bank_statement_line_account_user" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="point_of_sale.rule_pos_bank_statement_account_user" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="account.account_analytic_line_rule_billing_user" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="account.account_move_see_all" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="account.account_move_rule_group_invoice" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="helpdesk.helpdesk_ticket_report_analysis_rule_user" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_full_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_minimum_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_ticket_creater'))]"/>
+  </record>
+  <record id="helpdesk_timesheet.timesheet_line_rule_helpdesk_user" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_full_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_minimum_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_ticket_creater'))]"/>
+  </record>
+  <record id="helpdesk.helpdesk_ticket_user_rule" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_full_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_minimum_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_ticket_creater'))]"/>
+  </record>
+  <record id="helpdesk.helpdesk_user_rule" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_full_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_minimum_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_ticket_creater'))]"/>
+  </record>
+  <record id="maintenance.equipment_request_rule_admin_user" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_maintenance_jin_maintenance_maintenance_user')), Command.link(ref('BugFix-Studio-Misc.group_g_maintenance_jin_maintenance_minimum_rights'))]"/>
+  </record>
+  <record id="maintenance.equipment_rule_admin_user" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_maintenance_jin_maintenance_maintenance_user')), Command.link(ref('BugFix-Studio-Misc.group_g_maintenance_jin_maintenance_minimum_rights'))]"/>
+  </record>
+  <record id="base.api_key_public" model="ir.rule">
+    <field name="groups" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_sales_jin_sales_add_edit_del_ca_customers'))]"/>
+  </record>
+  <record id="account.account_analytic_def_account" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account.account_invoicing_menu" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="account.menu_action_account_form" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account.menu_action_account_journal_form" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account.menu_action_account_journal_group_list" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account.menu_action_currency_form" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account.menu_action_tax_group" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account.menu_board_journal_1" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account.menu_finance" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="account.menu_finance_configuration" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account.menu_finance_entries" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account.menu_finance_entries_actions" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account.menu_finance_entries_management" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account.menu_finance_reports" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account_accountant.account_tag_menu" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account_accountant.menu_account_group" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="account_accountant.menu_accounting" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="account_followup.customer_statements_menu" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="account_reports.menu_view_tax_units" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_work_centre_visibility'))]"/>
+  </record>
+  <record id="helpdesk.helpdesk_menu_team_dashboard" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_full_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_minimum_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_ticket_creater'))]"/>
+  </record>
+  <record id="helpdesk.menu_helpdesk_root" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_full_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_minimum_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_ticket_creater'))]"/>
+  </record>
+  <record id="hr_expense.menu_hr_expense_all_expenses" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="hr_expense.menu_hr_expense_my_expenses" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="hr_expense.menu_hr_expense_my_expenses_all" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="hr_expense.menu_hr_expense_report" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="hr_expense.menu_hr_expense_root" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_accounting_billing_limited_archived'))]"/>
+  </record>
+  <record id="mrp.menu_mrp_root" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_maintenance_jin_maintenance_maintenance_user')), Command.link(ref('BugFix-Studio-Misc.group_g_maintenance_jin_maintenance_minimum_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_master_plan_creator_add_a_product')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_master_plan_operator_replenish')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_mo_creator')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_mo_operator')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_production_orders_dismantler')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_those_with_only_view_rights'))]"/>
+  </record>
+  <record id="mrp_mps.mrp_mps_report_menu" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_master_plan_creator_add_a_product')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_master_plan_operator_replenish')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_mo_creator')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_mo_operator')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_production_orders_dismantler'))]"/>
+  </record>
+  <record id="purchase.menu_purchase_config" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Approvals.group_jin_po_approvers_po_amount_2'))]"/>
+  </record>
+  <record id="purchase.menu_purchase_root" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_purchase_jin_inv_pr_creators')), Command.link(ref('BugFix-Studio-Misc.group_g_purchase_jin_non_inv_pr_creators')), Command.link(ref('BugFix-Studio-Misc.group_g_purchase_jin_po_goods_receivers')), Command.link(ref('BugFix-Studio-Misc.group_g_purchase_jin_po_invoicing_payment_inventory_credit')), Command.link(ref('BugFix-Studio-Misc.group_g_purchase_jin_pr_view_only')), Command.link(ref('BugFix-Studio-Misc.group_g_purchase_jin_procurement_end_user_local')), Command.link(ref('BugFix-Studio-Misc.group_g_purchase_jin_procurement_view_only'))]"/>
+  </record>
+  <record id="purchase.purchase_report_main" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Approvals.group_jin_po_approvers_po_amount_2'))]"/>
+  </record>
+  <record id="sale.menu_sale_invoicing" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_sales_jin_sales_add_edit_del_ca_customers'))]"/>
+  </record>
+  <record id="sale.menu_sale_order" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_sales_jin_sales_add_edit_del_ca_customers'))]"/>
+  </record>
+  <record id="sale.menu_sale_quotations" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_sales_jin_sales_add_edit_del_ca_customers'))]"/>
+  </record>
+  <record id="sale.report_sales_team" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_sales_jin_sales_add_edit_del_ca_customers'))]"/>
+  </record>
+  <record id="sale.res_partner_menu" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_sales_jin_sales_add_edit_del_ca_customers'))]"/>
+  </record>
+  <record id="stock.menu_stock_root" model="ir.ui.menu">
+    <field name="groups_id" eval="[Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_full_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_helpdesk_jin_repair_minimum_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_mo_creator')), Command.link(ref('BugFix-Studio-Misc.group_g_manufacturing_jin_manufacturing_those_with_only_view_rights')), Command.link(ref('BugFix-Studio-Misc.group_g_purchase_jin_po_goods_receivers'))]"/>
+  </record>
+</odoo>
